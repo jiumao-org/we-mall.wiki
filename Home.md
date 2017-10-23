@@ -19,3 +19,6 @@ Welcome to the wechat-mall wiki!
 ### 其它组件服务
 * /api/*
 
+### 后台相关
+* /admin/*
+
